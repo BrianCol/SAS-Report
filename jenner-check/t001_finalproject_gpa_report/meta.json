@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_finalproject_gpa_report",
+  "source_file": "FinalProject.sas",
+  "source_blob_sha": "7d2e39f2c6e9baaafc575fbdd9af28040b18a6d0",
+  "source_commit": "674f0c926cbd39d76a3906acf3f98b41a1d330b2",
+  "notes": "STAT 224 final project: reads @-delimited transcript rows (ID/Date/Course/Credit/Grade), maps letter grades to GPA points, and builds three PROC REPORT tables (per-semester GPA + class standing, per-student overall + math/stat-only GPA with repeat-course counts, top-decile GPA list) plus a PROC SGPLOT boxplot of overall GPA. Adapted: infile wildcard over Data/*.txt replaced with inline datalines in the same @-delimited shape as the repo's real per-semester files (the shipped runner uploads only the script, not input files); ods html output path changed from an absolute SAS-Studio folder path to a relative one. Mock data: 3 synthetic students, 12 semester-records, sized so one student crosses the 60-130 earned-credit band the script filters Report 3/4 on, and including a repeated course to exercise the Repeats logic and a non-passing grade to exercise the earned/graded-credit distinction. Script logic, PROC options, and output semantics unchanged."
+}

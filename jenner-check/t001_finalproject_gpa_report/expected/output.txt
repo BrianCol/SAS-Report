@@ -1,0 +1,27 @@
+                                                        Report 1
+
+                             id        date   semestergpa   ec   gc        CumGPA  Standing
+                             S001A      175  3.4428571429  6.5  6.5  3.4428571429  Freshmen
+                             S001A      276  2.9916666667    5    5  3.2466873706  Freshmen
+                             S002B      175          3.06    4    4          3.06  Freshmen
+                             S002B      276  1.5538461538    3    3  2.4145054945  Freshmen
+                             S002B      378          3.35    3    3  2.6951538461  Freshmen
+                             S003C      175  3.5555555556    7    7  3.5555555556  Freshmen
+                             S003C      276          3.75    8    8  3.6592592593  Freshmen
+                             S003C      378          3.62    6    6  3.6480423281  Freshmen
+                             S003C      383  3.6608695652    8    8  3.6515808762  Freshmen
+                             S003C      384          3.76    9    9  3.6772590898  Sophmore
+                             S003C      385          3.76    9    9  3.6931030938  Sophmore
+                             S003C      386  3.6642857143    6    6   3.689840749  Sophmore
+                             S003C      387          3.76    9    9  3.7000251564  Junior
+                                                        Report 2
+
+ID        overall_gpafinal  overall_earned_creditfinal  overall_graded_creditfinal  Classesfinal  Repeatsfinal  overall_gpamath  overall_earned_creditmath  overall_graded_creditmath  Classesmath  Repeatsmath
+S001A         3.2022222222                        11.5                        11.5             8             2     3.5214285714                          6                          6            4            2
+S002B         2.7022222222                          10                          10             8             2             2.88                         10                         10            3            2
+S003C         3.6927927928                          62                          62            39                          3.778                         28                         28           16
+                                                        Report 3
+
+                                               ID        overall_gpafinal
+                                               S003C         3.6927927928
+                                                        Report 4
