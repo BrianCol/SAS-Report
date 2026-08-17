@@ -1,0 +1,27 @@
+{
+  "_captured_at": "2026-08-17T17:10:00Z",
+  "_captured_run_id": "r_2294355775814514a2cdccc62c83a6d9",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table report1 created.",
+    "NOTE: Table report2 created.",
+    "NOTE: PROC REPORT output 13 observations with 7 variables.",
+    "NOTE: PROC REPORT output 3 observations with 11 variables.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable id already exists on file WORK.REPORT1.",
+      "Variable date already exists on file WORK.REPORT1.",
+      "Variable id already exists on file WORK.REPORT2MATH.",
+      "Variable id already exists on file WORK.REPORT2FINAL.",
+      "Variable id already exists on file WORK.REPORT2."
+    ]
+  }
+}
